@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HolyVerse | Season 2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #050505; color: white; scroll-behavior: smooth; }
+        .purple-glow { box-shadow: 0 0 60px rgba(147, 51, 234, 0.2); }
+    </style>
+</head>
+<body>
+
+    <nav class="flex justify-between items-center px-10 py-6 border-b border-white/10 bg-black/50 backdrop-blur-md sticky top-0 z-50">
+        <div class="text-2xl font-black tracking-tighter italic">HOLYVERSE</div>
+        <div class="hidden md:flex gap-8 text-xs font-bold uppercase tracking-widest text-zinc-400">
+            <a href="#nfts" class="hover:text-white">NFTs</a>
+            <a href="#season2" class="hover:text-white">Season 2</a>
+            <a href="#apply" class="text-purple-400">Join Staff</a>
+        </div>
+        <button class="border border-zinc-700 px-6 py-2 text-xs font-bold uppercase hover:bg-white hover:text-black transition">Connect</button>
+    </nav>
+
+    <section class="text-center py-32 px-6">
+        <h1 class="text-6xl md:text-8xl font-black italic mb-6 tracking-tighter">THE EXPANSION</h1>
+        <p class="text-zinc-400 text-lg max-w-xl mx-auto mb-10 leading-relaxed">
+            Welcome to HolyVerse Season 2. New realms are opening. The battle between Heroes and Villains evolves now.
+        </p>
+        <div class="flex justify-center gap-4">
+            <a href="#apply" class="bg-purple-600 px-10 py-4 font-black italic rounded hover:bg-purple-500 transition shadow-lg shadow-purple-500/20">APPLY FOR STAFF</a>
+            <button class="border border-zinc-800 px-10 py-4 font-black italic rounded hover:bg-zinc-900 transition">LORE BOOK</button>
+        </div>
+    </section>
+
+    <section id="season2" class="max-w-6xl mx-auto px-10 py-24 text-center">
+        <div class="bg-zinc-900/50 border border-purple-500/20 p-16 rounded-3xl purple-glow">
+            <h2 class="text-4xl font-black mb-4 italic">COMING 2026</h2>
+            <p class="text-zinc-400">We are recruiting the best talent to help build the future of the HolyVerse.</p>
+        </div>
+    </section>
+
+    <section id="apply" class="max-w-2xl mx-auto px-6 py-32">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-black italic uppercase">Staff Recruitment</h2>
+            <p class="text-zinc-500 mt-2">Submit your info. We'll contact you on Discord.</p>
+        </div>
+        
+        <form class="space-y-4">
+            <input type="text" placeholder="Discord Username (e.g. Chad#1234)" class="w-full bg-zinc-900 border border-zinc-800 p-4 rounded-xl focus:outline-none focus:border-purple-500 transition">
+            <select class="w-full bg-zinc-900 border border-zinc-800 p-4 rounded-xl focus:outline-none focus:border-purple-500 transition">
+                <option>Select Role</option>
+                <option>Developer</option>
+                <option>Moderator</option>
+                <option>Graphic Designer</option>
+            </select>
+            <textarea placeholder="Tell us about your experience..." rows="4" class="w-full bg-zinc-900 border border-zinc-800 p-4 rounded-xl focus:outline-none focus:border-purple-500 transition"></textarea>
+            <button type="button" onclick="alert('Ready to connect to Discord!')" class="w-full bg-white text-black font-black py-4 rounded-xl hover:bg-zinc-200 transition">SUBMIT APPLICATION</button>
+        </form>
+    </section>
+
+    <footer class="py-20 text-center border-t border-zinc-900">
+        <p class="text-zinc-600 text-xs font-bold tracking-widest uppercase">© 2026 HolyVerse Global</p>
+    </footer>
+
+</body>
+</html>
